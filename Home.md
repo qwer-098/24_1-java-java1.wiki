@@ -4,7 +4,7 @@
 tip!
 * import 단축키: ctrl+shift+O
 * 자동정렬: ctrl+shift+F
-* new class: 전에 만들었던 파일 ctrl+c, ctrl+v, F2(이름 바꾸기!)
+* new class: 전에 만들었던 파일 ctrl+c, ctrl+v, F2(rename)
 
 주차별 파일~~>
 [~3주차](https://github.com/qwer-098/24_1-java-java1/tree/main/wo03)
